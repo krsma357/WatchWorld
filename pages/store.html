@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WatchWorld - Prodavnica</title>
+
+    <meta
+      name="description"
+      content="Prodavnica luksuznih satova WatchWorld. Pogledajte Rolex, Patek Philippe, Audemars Piguet, Omega i druge ekskluzivne modele."
+    />
+
+    <meta
+      name="keywords"
+      content="luksuzni satovi, kolekcionarski satovi, Rolex, Patek Philippe, Audemars Piguet, Omega, prodavnica satova"
+    />
+
+    <meta name="author" content="Nikola Krsmanovic" />
+
+    <link rel="stylesheet" href="../assets/style/style.css" />
+    <link rel="icon" href="../favicon.ico" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">WatchWorld</div>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Početna</a></li>
+          <li><a href="store.html" class="active">Prodavnica</a></li>
+          <li><a href="collections.html">Kolekcionarki primerci</a></li>
+          <li><a href="gallery.html">Galerija</a></li>
+          <li><a href="contact.html">Kontakt</a></li>
+          <li><a href="author.html">O Autoru</a></li>
+          <li><a href="#">ZIP</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero-page">
+      <div class="hero-page-content">
+        <h1>Ekskluzivna ponuda satova</h1>
+        <p>Pregledajte naše luksuzne modele i pronađite savršen sat za vas.</p>
+      </div>
+      <div class="hero-page-image">
+        <img
+          src="../assets/images/hero-watch-img-nobg.png"
+          alt="Luxury Watch"
+        />
+      </div>
+    </section>
+
+    <section class="shop-section">
+      <h2 class="shop-title">Prodavnica</h2>
+      <div class="container">
+        <aside class="shop-filters">
+          <h3>Filtriraj po:</h3>
+
+          <div class="filter-group">
+            <h4>Tip sata</h4>
+            <label
+              ><input type="checkbox" name="type" value="analog" />
+              Analogni</label
+            >
+            <label
+              ><input type="checkbox" name="type" value="digital" />
+              Digitalni</label
+            >
+            <label
+              ><input type="checkbox" name="type" value="hibrid" />
+              Hibrid</label
+            >
+          </div>
+
+          <div class="filter-group">
+            <h4>Tip narukvice</h4>
+            <label
+              ><input type="checkbox" name="strap" value="metal" />
+              Metalna</label
+            >
+            <label
+              ><input type="checkbox" name="strap" value="koza" /> Kožna</label
+            >
+            <label
+              ><input type="checkbox" name="strap" value="gumena" />
+              Gumena</label
+            >
+          </div>
+
+          <div class="filter-group">
+            <h4>Brend</h4>
+            <label
+              ><input type="checkbox" name="brand" value="rolex" /> Rolex</label
+            >
+            <label
+              ><input type="checkbox" name="brand" value="patek" /> Patek
+              Philippe</label
+            >
+            <label
+              ><input type="checkbox" name="brand" value="audemars" /> Audemars
+              Piguet</label
+            >
+            <label
+              ><input type="checkbox" name="brand" value="omega" /> Omega</label
+            >
+          </div>
+        </aside>
+
+        <div class="shop-main">
+          <div class="shop-sort">
+            <label for="sort">Sortiraj po:</label>
+            <select id="sort">
+              <option value="recommended">Preporučeno</option>
+              <option value="az">Naziv A-Z</option>
+              <option value="za">Naziv Z-A</option>
+              <option value="price-asc">Cena rastuće</option>
+              <option value="price-desc">Cena opadajuće</option>
+            </select>
+          </div>
+
+          <div class="shop-cards">
+            <div class="shop-card">
+              <img
+                src="../assets/images/rolex-submariner.jpg"
+                alt="Rolex Submariner"
+              />
+              <h3>Rolex Submariner</h3>
+              <p class="new-price">$12,000</p>
+            </div>
+
+            <div class="shop-card">
+              <img
+                src="../assets/images/patek-img.jpg"
+                alt="Patek Philippe Nautilus"
+              />
+              <h3>Patek Philippe Nautilus</h3>
+              <p class="old-price">$120,000</p>
+              <p class="new-price">$95,000</p>
+              <span class="badge sale">Akcija</span>
+            </div>
+
+            <div class="shop-card">
+              <img
+                src="../assets/images/ap-img.jpg"
+                alt="Audemars Piguet Royal Oak"
+              />
+              <h3>Audemars Piguet Royal Oak</h3>
+              <p class="old-price">$55,000</p>
+              <p class="new-price">$45,000</p>
+              <span class="badge sale">Akcija</span>
+            </div>
+
+            <div class="shop-card">
+              <img
+                src="../assets/images/omega-seamaster.jpg"
+                alt="Omega Seamaster"
+              />
+              <h3>Omega Seamaster</h3>
+              <p class="new-price">$6,500</p>
+            </div>
+
+            <div class="shop-card">
+              <img
+                src="../assets/images/rolex-daydate-img.jpg"
+                alt="Rolex Day Date"
+              />
+              <h3>Rolex Day Date</h3>
+              <p class="old-price">$40,000</p>
+              <p class="new-price">$32,000</p>
+              <span class="badge sale">Akcija</span>
+            </div>
+
+            <div class="shop-card">
+              <img
+                src="../assets/images/rolex-gmtmaster.jpg"
+                alt="Rolex GTM Master II"
+              />
+              <h3>Rolex GTM Master II</h3>
+              <p class="new-price">$15,000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-col">
+          <div class="logo">WatchWorld</div>
+          <div class="social-media">
+            <a href="https://www.facebook.com" target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="https://www.instagram.com" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://twitter.com" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" target="_blank"><i class="fas fa-sitemap"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Brendovi</h4>
+          <ul>
+            <li>Rolex</li>
+            <li>Patek Philippe</li>
+            <li>Audemars Piguet</li>
+            <li>Omega</li>
+            <li>Richard Mille</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Linkovi</h4>
+          <ul>
+            <li><a href="../index.html">Početna</a></li>
+            <li><a href="store.html">Prodavnica</a></li>
+            <li><a href="collections.html">Kolekcionarski primerci</a></li>
+            <li><a href="gallery.html">Galerija</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Informacije</h4>
+          <ul>
+            <li>Adresa: Beograd, Srbija</li>
+            <li>Email: info@watchworld.rs</li>
+            <li>Telefon: +381 11 123 4567</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 WatchWorld. Sva prava zadržana.</p>
+      </div>
+    </footer>
+  </body>
+</html>
